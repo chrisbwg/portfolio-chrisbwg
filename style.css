@@ -755,3 +755,26 @@ main,
   }
 }
 
+/* =====================================
+   IMAGE PROJET KITUMAINI - RESPONSIVE
+===================================== */
+
+.project-art.art-kitumaini {
+    height: auto !important;
+    width: auto;
+    margin: 0 14px;
+    padding: 0;
+    overflow: hidden;
+    display: block;
+    border-radius: 8px;
+    background: #ffffff;
+}
+
+.art-kitumaini img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    object-fit: contain;
+    object-position: center;
+}
