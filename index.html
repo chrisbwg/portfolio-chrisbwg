@@ -118,5 +118,14 @@
 <footer class="footer"><div class="footer-content"><a class="logo" href="#home">BWG<span></span></a><p>© <span id="year">2026</span> Christian Bwanga. Tous les droits sont réservés.</p><p class="social-title"></p><div class="social-icons">
 <a href="https://www.instagram.com/chris_bwg" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a><a href="https://wa.me/243846677097" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a><a href="https://www.linkedin.com/in/christian-bwanga-1819b5392?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a><a href="https://x.com/ChrisBwang26463" target="_blank" rel="noopener" aria-label="X"><i class="fab fa-x-twitter"></i></a><a href="https://github.com/chrisbwg-max" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a><a href="tel:0979418071" aria-label="Téléphone"><i class="fas fa-phone"></i></a></div></div></footer>
 <script src="script.js"></script>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("/sw.js")
+      .then(() => console.log("Chris BWG PWA activée"))
+      .catch((error) => console.error(error));
+  });
+}
+</script>
 </body>
 </html>
